@@ -63,3 +63,13 @@ The analysis used aggregated Shopify reports. Traffic-source, device-level, indi
 
 ## Acknowledgement
 Prepared as part of the Fanshawe College Data Analytics Capstone, Team 5, December 2026. The analysis and dashboard were developed collaboratively. Individual contributions should be represented accurately.
+## Power BI Dashboard Screenshots
+
+### Sales Performance Dashboard
+
+
+![Sales Performance](artifacts/WhatsApp%20Image%202026-12-06%20at%203.40.23%20PM.jpeg)
+
+### Product Performance Dashboard
+
+![Product Performance](artifacts/WhatsApp%20Image%202026-12-06%20at%203.40.23%20PM%20(1).jpeg)
