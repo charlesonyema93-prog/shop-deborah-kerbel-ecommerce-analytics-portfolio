@@ -1,0 +1,7 @@
+*.csv
+*.xlsx
+*.xls
+*.pbix
+.env
+.DS_Store
+Thumbs.db
